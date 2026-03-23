@@ -1,0 +1,11 @@
+id,ticker,name,sector,risk_score,safety_factor,created_at
+s-001,TCS,Tata Consultancy Services,Technology,,,2026-03-23 03:05:15
+s-002,RELIANCE,Reliance Industries,Energy,,,2026-03-23 03:05:15
+s-003,HDFCBANK,HDFC Bank,Banking,,,2026-03-23 03:05:15
+s-004,GOLDBEES,Nippon India Gold ETF,Commodities,,,2026-03-23 03:05:15
+s-005,INFY,Infosys Ltd,Technology,,,2026-03-23 03:05:15
+s-006,WIPRO,Wipro Ltd,Technology,,,2026-03-23 03:05:15
+s-007,SBIN,State Bank of India,Banking,,,2026-03-23 03:05:15
+s-008,ONGC,Oil & Natural Gas Corp,Energy,,,2026-03-23 03:05:15
+s-009,SUNPHARMA,Sun Pharmaceutical,Pharma,,,2026-03-23 03:05:15
+s-010,NIFTYBEES,Nippon India Nifty ETF,Index,,,2026-03-23 03:05:15

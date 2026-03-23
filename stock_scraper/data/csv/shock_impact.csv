@@ -1,0 +1,51 @@
+shock,ticker,price_drop_pct,days_to_stabilize,recovery_level
+Covid-19 market crash,TCS,-22.12,8,partial
+Covid-19 market crash,RELIANCE,-30.45,10,full
+Covid-19 market crash,HDFCBANK,-32.36,11,none
+Covid-19 market crash,GOLDBEES,-10.81,6,full
+Covid-19 market crash,INFY,-28.76,10,partial
+Covid-19 market crash,WIPRO,-27.38,8,none
+Covid-19 market crash,SBIN,-38.84,40,none
+Covid-19 market crash,ONGC,-32.2,6,partial
+Covid-19 market crash,SUNPHARMA,-19.06,10,full
+Covid-19 market crash,NIFTYBEES,-28.73,10,none
+Russia-Ukraine war,TCS,-8.54,1,full
+Russia-Ukraine war,RELIANCE,-6.85,8,full
+Russia-Ukraine war,HDFCBANK,-12.96,7,full
+Russia-Ukraine war,GOLDBEES,1.14,3,went_up
+Russia-Ukraine war,INFY,-3.04,1,full
+Russia-Ukraine war,WIPRO,-5.9,1,full
+Russia-Ukraine war,SBIN,-13.98,7,full
+Russia-Ukraine war,ONGC,-4.12,1,full
+Russia-Ukraine war,SUNPHARMA,-3.03,1,full
+Russia-Ukraine war,NIFTYBEES,-7.49,7,full
+SVB Bank collapse,TCS,-7.88,8,partial
+SVB Bank collapse,RELIANCE,-8.61,7,partial
+SVB Bank collapse,HDFCBANK,-5.25,4,partial
+SVB Bank collapse,GOLDBEES,-0.84,1,full
+SVB Bank collapse,INFY,-8.82,10,partial
+SVB Bank collapse,WIPRO,-8.19,10,partial
+SVB Bank collapse,SBIN,-10.03,11,partial
+SVB Bank collapse,ONGC,-5.57,11,partial
+SVB Bank collapse,SUNPHARMA,-1.44,4,full
+SVB Bank collapse,NIFTYBEES,-4.11,11,partial
+US chip export ban on China,TCS,-0.85,1,full
+US chip export ban on China,RELIANCE,-2.29,3,full
+US chip export ban on China,HDFCBANK,-4.09,5,full
+US chip export ban on China,GOLDBEES,-2.29,10,partial
+US chip export ban on China,INFY,-0.66,5,full
+US chip export ban on China,WIPRO,-7.5,7,partial
+US chip export ban on China,SBIN,-2.11,5,full
+US chip export ban on China,ONGC,-4.7,6,partial
+US chip export ban on China,SUNPHARMA,0.02,3,went_up
+US chip export ban on China,NIFTYBEES,-1.29,3,full
+India election volatility,TCS,1.2,1,went_up
+India election volatility,RELIANCE,-2.32,1,full
+India election volatility,HDFCBANK,-3.16,1,full
+India election volatility,GOLDBEES,-1.19,1,full
+India election volatility,INFY,-0.94,1,full
+India election volatility,WIPRO,-0.01,1,full
+India election volatility,SBIN,-6.64,1,full
+India election volatility,ONGC,-10.61,1,full
+India election volatility,SUNPHARMA,-2.05,1,full
+India election volatility,NIFTYBEES,-0.27,1,full

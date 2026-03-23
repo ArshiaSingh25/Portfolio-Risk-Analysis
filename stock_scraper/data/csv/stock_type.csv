@@ -1,0 +1,17 @@
+stock_id,portfolio_type,type_weight
+s-001,tech,0.95
+s-001,balanced,0.6
+s-002,energy,0.85
+s-002,balanced,0.55
+s-003,safe_haven,0.7
+s-003,balanced,0.65
+s-004,safe_haven,0.97
+s-005,tech,0.93
+s-005,balanced,0.58
+s-006,tech,0.88
+s-007,safe_haven,0.6
+s-007,balanced,0.5
+s-008,energy,0.9
+s-009,balanced,0.65
+s-010,balanced,0.8
+s-010,safe_haven,0.55
